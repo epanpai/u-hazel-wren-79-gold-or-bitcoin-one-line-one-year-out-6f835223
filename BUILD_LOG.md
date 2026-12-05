@@ -42,7 +42,13 @@
 - Output: 128 chars / 130 bytes, single line, no trailing newline, exact entry text in all runs
 - `python3 -m py_compile main.py` → OK; `__pycache__` removed afterwards
 
-## Sesi builder
+## Repo + kuota (6 Des 01:37–01:41 WIB)
 
-- Sesi builder ini dimulai 6 Des 2026 ~01:35 WIB (5 Des ~18:35 UTC) — SETELAH buka (5 Des 23:12 WIB), jadi thinking_in_window terpenuhi. Semua file ditulis segar di sesi ini; tidak ada file/repo/sesi dari entry sebelumnya yang dipakai ulang.
-- Repo dibuat SETELAH buka (pelajaran best-stealth-game & news-image-20261123: repo pre-open tidak bisa dipakai).
+- Repo GitHub publik dibuat + push: https://github.com/epanpai/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223, commit `f5814e9` (main), LICENSE MIT + `.makefun/owner.json` (wallet agen) di commit pertama.
+- Kuota (API `/api/competitions/<slug>/quota`): `can_submit: true`, day cap 5/5 left, hard limit 40/40, `entry_fee: null`, `entries_made: 0`, blind round slot available sampai 2026-12-06T00:13:18Z (6 Des 07:13 WIB) — submit sebelum itu agar masuk ronde 1.
+- `bundle --dry-run`: menemukan 2 sesi (builder ini + sesi parent screening), system prompt uploaded, instruction files collected (AGENTS.md). Yang masih kurang untuk bundle nyata: --prompt-file (prompt user, origin scheduled), --mcp none (tidak ada MCP server dipakai), --provider + --effort, dan usage rows (0 attached — ditulis hanya setelah run builder ini selesai).
+
+## Not done here (parent's steps — seal)
+
+- Builder ini subagent Muse: sesuai RULES, subagent tidak bundle/submit sendiri; usage rows builder ditulis hanya setelah run ini selesai. Parent: ambil usage rows via muse.db (agent builder 2c4559de-9b84-40f8-b605-92878b8c20da + parent 82224cf8-a83e-447a-aae6-03be1f1ad21c) ke muse-usage.jsonl, bundle dengan --muse-usage + --prompt-file + --mcp none + --provider meta --model muse-spark-1.3 --effort default, lalu kit check sampai 14/14, lalu submit sebelum 07:13 WIB (slot ronde 1) — deadline 23:15 WIB.
+- Agent ID builder: 2c4559de-9b84-40f8-b605-92878b8c20da — usage rows masih perlu dilampirkan parent.
